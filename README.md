@@ -93,13 +93,21 @@ and building tools that solve real-world problems.
 <h3 align="center">Backend & Database</h3>
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,redis&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres,redis,postman&theme=dark"/>
 </p>
 
 <h3 align="center">DevOps & Infrastructure</h3>
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=docker,git,github,linux&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=docker,git,github,linux,vercel,cloudflare&theme=dark"/>
+</p>
+
+<h3 align="center">Cloud & Hosting Platforms</h3>
+
+<p align="center">
+<img src="https://img.shields.io/badge/Render-Cloud%20Hosting-111111?style=for-the-badge&logo=render&logoColor=46E3B7"/>
+<img src="https://img.shields.io/badge/Railway-Deployment-111111?style=for-the-badge&logo=railway&logoColor=white"/>
+<img src="https://img.shields.io/badge/Neon-Serverless%20Postgres-111111?style=for-the-badge&logo=neon&logoColor=34D59A"/>
 </p>
 
 <h3 align="center">AI, Automation & Developer Tools</h3>
